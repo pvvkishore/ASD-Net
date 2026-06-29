@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.ipynb_checkpoints/
+
+# Large artifacts — hosted on Zenodo (see README)
+checkpoints_final/
+checkpoints_frozen/
+features_dinov2_s14_reg4.pt
+*.pt
+*.pth
+*.npz
+
+# Generated figures (regenerable from scripts)
+figures/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+*.swp
+
+# Environment
+.env
+venv/
+env/
+.venv/
+
+# Data — never commit raw WLISL-SIL clips
+data/
+*.mp4
+*.avi
+*.mov
